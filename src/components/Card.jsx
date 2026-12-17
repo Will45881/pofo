@@ -1,23 +1,11 @@
-import d from '../assets/d.jpg';
-
-function Card () {
-const title = "About me";
-const description = "This is a card about me. Cool little me. The coolest of all me's to ever me.";
-const emoji = "🃏";
-return (
-
-<div className="card">
-    <span style={{ fontSize: "48px" }}>{emoji}</span>
-    <h3>{title}</h3>
-    <p>{description}</p>
-    <p> This is a picture of me letting loose!</p>
-    <img
-      src={d}
-      className="card-image"
-      alt="Me letting loose"
-    />
-</div>  
-);
-
+function Card(props) {
+  return (
+    <div className="border-2 border-pink-600 bg-black-100 p-4 m-4 rounded-lg shadow-md">
+      <h3 className="text-2xl mb-2">{props.title}</h3>
+      <p>{props.review}</p>
+      <a className="bg-cyan-300 p-2 rounded inline-block mt-4 hover:bg-#7fe7f5-400" href={props.link} target="_blank">Google Maps Link</a>
+    </div>
+  )
 }
-export default Card;
+
+export default Card
